@@ -20,19 +20,19 @@ Change class of all table opening tags in HTML page before pasting to canvas
 | Department   | Chemistry and Biochemistry                   |
 | Time         | Friday 14:00–15:50[^1]                       |
 | Modality     | In-person                                    |
-| Location     | Science 1-242                                |
+| Location     | IT-290                                |
 | Instructor   | Dr. Hubert Muchalski                         |
 | Email        | hmuchalski@mail.fresnostate.edu[^2]          |
 | Office       | Science 1, room 352                          |
 | Office phone | 559-278-2711                                 |
-| Office Hours | Mon, Wed 11:00-11:50 and by appointment[^3]  |
+| Office Hours | TBA and by appointment[^3]  |
 
 
-[^1]: Class time assumes 10 min break after first 50 min. If we do not have a break, the class will end at 15:40. 
+[^1]: Catalog class time assumes 10 min break after each 50 min. If we do not have a break, the class will end at 15:40. 
 [^2]: Please read the [communication policy](#communication-and-instructor-availability) for details about instructor availability.  
 [^3]: [Schedule an appointment][1-on-1-calendar] using Google Calendar.
 
-[1-on-1-calendar]: https://calendar.app.google/mUmzNPCnZLXESrCQ8
+[1-on-1-calendar]: https://calendar.app.google/fCWM2LJCNbThzuXw8
 
 ## How to use this syllabus
 
@@ -50,12 +50,12 @@ In your previous chemistry courses, you were often told what a molecule was. In 
 
 ### Course materials and technology
 
-- **Personal computer:** You will need an x86-class personal computer that can run standalone applications. Tablets and other mobile devices will not work.
-- **MestReNova (Mnova).** Leading app for processing and analyzing spectroscopic data. We will use it to process raw datasets, analyze spectra, and create publication-ready graphics and reports. The department purchased a multi-user license. Instructions on how to obtain and activate the license will be posted on Canvas and provided by the instructor.
-- **ChemDraw.** Leading app for drawing structures, reactions, diagrams, and more. The department purchased a multi-user license. The instructor will provide instructions on how to obtain and activate the software.
-- **Canvas:** The central repository for all course materials and information is our Canvas site, accessible through [https://fresnostate.instructure.com/courses/122564](https://fresnostate.instructure.com/courses/122564). The Canvas site will house assignments, grades, and links to materials/resources.
+- **Personal computer:** You will need an x86-class personal computer that can run standalone applications (Windows, macOS, or Linux). Tablets and other mobile devices will not work.
+- **MestReNova (MNova).** Commonly used application for processing and analyzing spectroscopic data. We will use it to process raw datasets, analyze spectra, and create publication-ready graphics and reports. The department purchased a multi-user license. Instructions on how to obtain and activate the license will be posted on Canvas and provided by the instructor.
+- **ChemDraw.** Commonly used application for drawing structures, reactions, diagrams, and more. The department purchased a multi-user license. The instructor will provide instructions on how to obtain and activate the software.
+- **Canvas:** The central repository for all course materials and information is our Canvas site, accessible through [https://fresnostate.instructure.com/courses/137121](https://fresnostate.instructure.com/courses/137121). The Canvas site will house assignments, grades, and links to materials/resources.
 - **Document scanning tool**: Some assignments in this course are going to be done on paper. A mobile device with a scanning app can do a sufficient job at converting paper documents into PDFs. There are several options available for both iOS and Android. Find one that you like and learn how to use it.
-- **Zoom:** Virtual meetings (if any) will be held via Zoom. Links and passwords to Zoom meetings will be published on Canvas.
+- **Zoom:** The instructor will likely travel on university business. If possible, class meetings and office hourse will be held via Zoom. Links and passwords to Zoom meetings will be published on Canvas.
 
 ### Assumed prior knowledge and skills
 
@@ -63,7 +63,7 @@ This course is a continuation of the sophomore organic chemistry course (CHEM 12
 
 - draw valid structures of organic molecules and understand the electronic information conveyed by the molecular drawings. 
 - identify functional groups, condensed formulas, and standard abbreviations of fragment groups.
-- distinguish between localized and delocalized bonding systems. I can draw resonance forms to show electron delocalization.
+- distinguish between localized and delocalized bonding systems; draw resonance forms to show electron delocalization.
 - use IUPAC nomenclature rules to convert structure to name and name to structure, including markers of absolute (R/S) and relative (*cis*/*trans*, *E*/*Z*, *syn*/*anti*) stereochemical information.
 
 ## Course-level learning objectives
@@ -103,13 +103,15 @@ The grading system emphasizes *growth*, and your work will be required to meet c
 
 You will first encounter problems in the *Class Primer* assignment, putting time and effort into attempting to solve the problems. During the class meeting, you and your classmates will help us come to a common understanding of the solutions through in-class discussions. 
 
-Grading: completion by the deadline. Not revisable. 
+Grading regime: completion by the deadline. 
+Revisions: not allowed.  
 
 ### Spec ID Datasets
 
 Every few weeks, you will be assigned a _Spec ID Dataset_, a collection of spectroscopy problems to solve and write up in the form of a report that documents the process of proposing the structure from the data. We will begin with specta packets of processed spectra. Still, as the semester progresses, you will receive unprocessed (raw) data, and your task will be to process, analyze, and report the structural assignment. The problems in each assigned dataset will be a combination of problems discussed in class and new spectra. 
 
-Grading regime: completion according to given specifications. Revisable. 
+Grading regime: completion according to specifications.
+Revisions: allowed (with limitations).
 
 ### S3 Project
 
@@ -120,6 +122,7 @@ The best part about spectroscopy is doing it. Therefore, each student will recei
 - Level 3: Analyzed the data and solve the structure
 
 Grading regime: completion according to the specifications for each level
+Revisions: allowed (with limitations).
 
 ### Special application dataset
 
@@ -132,7 +135,6 @@ Grading regime: EMR rubric based on completion and correctness according to the 
 Your course grade is determined using the table below. To earn a particular letter grade, **all** requirements in the column for that grade must be met. A failing grade (F) is given if all the requirements for a "D" are not met. If the total number of assignments of a given type changes due to scheduling or other issues, this table will be updated accordingly.
 
 <!-- 
-
 - Too many Spec ID assignments or they were too large. Break down into smaller assignments or reduce the number of required assignments for each grade
 - Launch the S3 project earlier in the semester so that students have more time to work on it. Consider classroom short presentations on the data and progress of the S3 project to keep it on students' minds and to encourage them to work on it throughout the semester, rather than waiting until the end. Consider breaking down the S3 project into smaller assignments with separate deadlines for each part. Consider adding a "Level 0" for the S3 project that involves training on how to use the spectrometers, so that students can get started on it earlier in the semester.
 - Special application project unlocks after a certain number of Spec ID datasets are completed. 
@@ -141,15 +143,14 @@ Your course grade is determined using the table below. To earn a particular lett
 
 | Assignment group    | D   | C   | B   | A   |
 | ------------------- | --- | --- | --- | --- |
-| Class Primer        | 60% | 70% | 80% | 90% |
-| Spec ID Datasets    | 1   | 2   | 4   | 5   | 
+| Class Primer        | 50% | 60% | 70% | 80% |
+| Spec ID Datasets    | 0   | 1   | 2   | 4   | 
 | S3 Project          | -   | L1  | L2  | L3  |
 | Special application | -   | -   | -   | Yes | 
 
-If you complete half of the datasets, work on Class Primers before class so you can stay engaged during class, you can expect to pass the class with a grade of "C". 
 
 > [!IMPORTANT]
-> A higher score in one category cannot be used as an argument to "prop up" an insufficient score in another category. For example, solving more SpecID Datasets will not compensate for a lower score on Class Primers. 
+> A higher score in one category cannot be used to "prop up" insufficient score in another category. For example, solving more SpecID Datasets will not compensate for a lower score on Class Primers.
 
 ### A few words about due dates[^4]
 
