@@ -35,7 +35,7 @@ Welcome to CHEM 129A, Organic Chemistry Laboratory! This course will introduce y
 
 [^64ce62d3]: All email sent through Canvas are sent to my email but sometimes I don't check my email for hours but do check Canvas inbox. Usually, my response time is *within 24 hours of reading the message*. We also have online course tools where you can ask questions to the entire class at any time, making it more likely to get a quick response.
 
-# Course goals$$
+# Course goals
 
 CHEM 129A is a two-unit introductory laboratory course in organic chemistry. It is primarily concerned with introducing the tools and techniques that organic chemists use to synthesize and investigate the properties of organic compounds (see the [list below](#slo)). Some of these techniques are the same or similar to those you learned in general chemistry courses but may be modified because the experiments use very small amounts of material (micro-scale techniques). Students who successfully complete CHEM 129A generally enroll in CHEM 129B, which further develops students' laboratory skills. Some students then continue with CHEM 190, undergraduate research or independent study.
 
