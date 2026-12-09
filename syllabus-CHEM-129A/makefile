@@ -13,10 +13,11 @@
 ts := $(shell /bin/date "+%y%m%d%H%M")
 
 # Semester variable
-SEMESTER=2267-fall-2026
+SEMESTER=2273-spring-2027
 
-# Convert all files in this directory that have a .md suffix
-SOURCE_DOCS := $(wildcard *.md)
+# Markdown file(s) to convert; override on the command line, e.g.
+#   make pdf SOURCE_DOCS=syllabus-lab-129A.md
+SOURCE_DOCS ?= syllabus-129a-2273-draft0.md
 
 # Create pandoc files appended with semester name
 
@@ -43,10 +44,13 @@ PUBLISHED_DOCS=\
 RM=/bin/rm
 CP=/bin/cp
 PANDOC=/usr/local/bin/pandoc
+CROSSREF=$(abspath ../../pandoc-crossref)
 
 # Pandoc
 
-PANDOC_OPTIONS=-f markdown+smart
+PANDOC_INPUT=-f markdown+smart
+CROSSREF_OPTIONS=--filter $(CROSSREF) -M linkReferences=true -M nameInLink=true
+PANDOC_OPTIONS=$(PANDOC_INPUT) $(CROSSREF_OPTIONS)
 
 PANDOC_MD_OPTIONS=-t markdown
 PANDOC_HTML_OPTIONS=--to html5
@@ -61,7 +65,7 @@ PANDOC_DOCX_CALIBRI_OPTIONS=--reference-doc=/Users/hmuchalski-local/.pandoc/temp
 # Pattern-matching rules. The "md" rule is for achiving purposes
 
 %-$(SEMESTER).txt : %.md
-	$(PANDOC) $(PANDOC_OPTIONS) $(PANDOC_MD_OPTIONS) -o $@ $<
+	$(PANDOC) $(PANDOC_INPUT) $(PANDOC_MD_OPTIONS) -o $@ $<
 	cp $@ pandoc-builds/$(ts)-$@
 
 %-$(SEMESTER).html : %.md
@@ -99,6 +103,10 @@ PANDOC_DOCX_CALIBRI_OPTIONS=--reference-doc=/Users/hmuchalski-local/.pandoc/temp
 
 %-$(SEMESTER)-test.docx : %.md
 	$(PANDOC) $(PANDOC_OPTIONS) $(PANDOC_DOCX_OPTIONS) -o $@ $<
+
+ifeq ($(wildcard $(CROSSREF)),)
+$(error pandoc-crossref not found at $(CROSSREF))
+endif
 
 # Targets and dependencies
 

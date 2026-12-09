@@ -1,58 +1,43 @@
-Fall 2026
-
-# Table of Contents
-
-[Course Information [1](#course-information)](#course-information)
-
-[Instructor Information
-[2](#instructor-information)](#instructor-information)
-
-[Assessments and grading
-[5](#assessments-and-grading)](#assessments-and-grading)
-
-[Course Policies & Safety Issues
-[5](#course-policies-safety-issues)](#course-policies-safety-issues)
-
-[University Policies [7](#university-policies)](#university-policies)
-
-[Course Calendar [9](#course-calendar)](#course-calendar)
-
-[Appendix A: Keeping records in the laboratory (lab notebook)
-[11](#appendix-a-keeping-records-in-the-laboratory-lab-notebook)](#appendix-a-keeping-records-in-the-laboratory-lab-notebook)
-
-[Appendix B: Grading rubrics
-[12](#appendix-b-grading-rubrics)](#appendix-b-grading-rubrics)
+---
+title: "Course Syllabus"
+subtitle: "Organic Chemistry Laboratory I (CHEM 129A)"
+date: Spring 2027
+author: "Hubert Muchalski, Ph.D."
+tblPrefix:
+  - "Table"
+  - "Tables"
+---
 
 # Course Information
 
-> **Course Modality**: in-person, attendance mandatory
->
-> **Course ID**:
->
-> **Units**: 2
->
-> **Class Meeting Location & Time**: Science 1, room 370 or 372
->
-> **Canvas**:
-> [<u>fresnostate.instructure.com</u>](https://fresnostate.instructure.com)
->
-> **Prerequisites**: CHEM 8 of CHEM 128A with a C grade or better. If
-> co-enrolled in CHEM 128A, then CHEM 1B and CHEM 1BL must be passed
-> with a C grade or better.
->
-> **Course description**: CHEM 129A is a two-unit introductory
-> laboratory course in organic chemistry. It primarily introduces the
-> core experimental techniques organic chemists use to synthesize and
-> investigate the properties of organic compounds. Some of these
-> techniques are the same or similar to those you learned in general
-> chemistry courses. Still, they may be modified because the experiments
-> use very small amounts of material (on a microscale). Students who
-> complete CHEM 129A generally enroll in CHEM 129B, which further
-> develops students' laboratory skills. Some students then continue with
-> CHEM 190, undergraduate research, or independent study. Course fee
-> \$60.
+**Course Modality**: in-person, attendance mandatory
 
-# Instructor Information 
+**Course ID**:
+
+**Units**: 2
+
+**Class Meeting Location & Time**: Science 1, room 370 or 372
+
+**Canvas**:
+[fresnostate.instructure.com](https://fresnostate.instructure.com)
+
+**Prerequisites**: CHEM 8 or CHEM 128A with a C grade or better. If
+co-enrolled in CHEM 128A, then CHEM 1B and CHEM 1BL must be passed
+with a C grade or better.
+
+**Course description**: CHEM 129A is a two-unit introductory
+laboratory course in organic chemistry. It primarily introduces the
+core experimental techniques organic chemists use to synthesize and
+investigate the properties of organic compounds. Some of these
+techniques are the same or similar to those you learned in general
+chemistry courses. Still, they may be modified because the experiments
+use very small amounts of material (on a microscale). Students who
+complete CHEM 129A generally enroll in CHEM 129B, which further
+develops students' laboratory skills. Some students then continue with
+CHEM 190, undergraduate research, or independent study. Course fee
+\$60.
+
+# Instructor Information
 
 | **Sec** | **Days** | **Time** | **Room** | **Instructor** | **Office Hours** | **Office Location** |
 |----|----|----|----|----|----|----|
@@ -67,7 +52,7 @@ Fall 2026
 | 11 | TuTh | 17:00–19:50 | S-370 | Kalyan Munshi |  |  |
 | 12 | TuTh | 17:00–19:50 | S-372 | Inderpal Sekhon |  |  |
 
-. Instructors and their contact information.
+Table: Instructors and their contact information. {#tbl:instructors}
 
 ## Coordinator information
 
@@ -81,21 +66,21 @@ Fall 2026
 
 ## Required Course Materials
 
-> **Techniques Manual**: [Organic Chemistry Lab
-> Techniques](https://chem.libretexts.org/Bookshelves/Organic_Chemistry/Book:_Organic_Chemistry_Lab_Techniques_(Nichols))
-> (via LibreTexts) by Lisa Nichols is a valuable additional resource on
-> laboratory techniques.
->
-> **Textbook** (optional): Microscale Approach to Organic Laboratory
-> Techniques, 6th ed by Pavia, Lampman, Kriz, and Engel, published by
-> Thompson/Brooks Cole, ISBN-13 978-1305968349. Many experiments in this
-> course are modified versions of experiments from the textbook. Older
-> editions are acceptable, but the experiment numbers may be different.
->
-> **Blue Books**: Standard examination books, one per experiment.
->
-> **Personal Protective Equipment**: Lab coat and approved safety
-> goggles. Disposable nitrile gloves will be provided.
+**Techniques Manual**: [Organic Chemistry Lab
+Techniques](https://chem.libretexts.org/Bookshelves/Organic_Chemistry/Book:_Organic_Chemistry_Lab_Techniques_(Nichols))
+(via LibreTexts) by Lisa Nichols is a valuable additional resource on
+laboratory techniques.
+
+**Textbook** (optional): Microscale Approach to Organic Laboratory
+Techniques, 6th ed by Pavia, Lampman, Kriz, and Engel, published by
+Thomson/Brooks Cole, ISBN-13 978-1305968349. Many experiments in this
+course are modified versions of experiments from the textbook. Older
+editions are acceptable, but the experiment numbers may be different.
+
+**Blue Books**: Standard examination books, one per experiment.
+
+**Personal Protective Equipment**: Lab coat and approved safety
+goggles. Disposable nitrile gloves will be provided.
 
 ## Student Learning Outcomes
 
@@ -124,7 +109,7 @@ Students who successfully complete CHEM 129A should be able to:
 For more details, refer to the Department Student Learning Outcomes
 modeled after American Chemical Society [Guidelines for Bachelor’s
 Degree
-Programs.](https://www.acs.org/education/policies/acs-approval-program/guidelines.html)
+Programs](https://www.acs.org/education/policies/acs-approval-program/guidelines.html).
 
 ## Architecture of the course
 
@@ -154,8 +139,8 @@ lab reports.
 
 There are several experiments scheduled for the semester, each with
 graded components reflecting your effort before, during, and after the
-lab. Clear grading rubrics in [Appendix B ensure fair recognition of
-your work](#appendix-b-grading-rubrics).
+lab. Clear grading rubrics in [Appendix B](#appendix-b-grading-rubrics) ensure fair recognition of
+your work.
 
 ### Pre-lab assignment
 
@@ -166,7 +151,7 @@ two areas: theoretical and practical. Knowing the theory behind the
 phenomena studied in the experiment helps explain the observations.
 Practical aspects involve studying the techniques, as well as the
 chemical safety related to the techniques and the substances involved.
-Prel-lab assignments will ask you to review safety information, answer
+Pre-lab assignments will ask you to review safety information, answer
 questions, and collect other information relevant to the experiment.
 
 ### In-Lab Observations & Data Collection
@@ -208,7 +193,7 @@ Practical is a culminating assignment that will test your organic
 chemistry laboratory skills. The first practical will cover technical
 bench skills you will learn and practice throughout the semester. Your
 task will be to execute a procedure, isolate and purify the product, and
-determine its identity of the final product. All aspects of the
+determine the identity of the final product. All aspects of the
 experiments will be done in the lab. The second practical will cover
 data analysis skills and how well you connect the experiment to the
 underlying theory.
@@ -222,7 +207,7 @@ the experimental work.
 
 # Assessments and grading
 
-[Table 2](#_Ref187176048) lists the types of graded work that you will
+@tbl:weights lists the types of graded work that you will
 be asked to do in this course and the weights for each assignment group.
 
 | **Assessment group**              | **Weight (%)** |
@@ -235,15 +220,11 @@ be asked to do in this course and the weights for each assignment group.
 | ChemDraw (extra credit)           |              3 |
 | **Total**                         |        **103** |
 
-<span id="_Ref187176048" class="anchor"></span>Table 2 Assignment and
-Point Distribution
+Table: Assignment groups and their weights. {#tbl:weights}
 
 ## Letter Grades
 
-<span id="_Ref187179769" class="anchor"></span>Table 3: Distribution of
-Letter Grade to Percent and Points
-
-[Table 3](#_Ref187179769) shows the distribution of letter grades as
+@tbl:grades shows the distribution of letter grades as
 percentages. A final grade of C or higher is required to pass this
 class.
 
@@ -255,6 +236,8 @@ class.
 |        D         | 60–69       |
 |        F         | \<60        |
 
+Table: Letter grades and percentage cutoffs. {#tbl:grades}
+
 # Course Policies & Safety Issues
 
 These principles will be discussed in detail during the first week of
@@ -263,7 +246,7 @@ Also, refer to the [American Chemical Society's Guidelines for Chemical
 Laboratory Safety in Academic
 Institutions](https://www.acs.org/content/dam/acsorg/about/governance/committees/).
 
-## Code of Safe Practices in Chemical Laboratory 
+## Code of Safe Practices in Chemical Laboratory
 
 1.  NO food or drink in the laboratory.
 
@@ -309,11 +292,11 @@ Absence](http://www.fresnostate.edu/academics/facultyaffairs/documents/apm/232.p
 Late assignments will not be accepted for a grade unless the absence
 meets the guidelines set forth by the university policy [APM 232: Policy
 on Student
-Absence.](http://www.fresnostate.edu/academics/facultyaffairs/documents/apm/232.pdf)
+Absence](http://www.fresnostate.edu/academics/facultyaffairs/documents/apm/232.pdf).
 
-**Plagiarism Detection:** <span class="mark">The campus subscribes to
+**Plagiarism Detection:** The campus subscribes to
 Turnitin, a plagiarism prevention service, through Canvas. You will need
-to submit written assignments to Turnitin. Student work will</span> be
+to submit written assignments to Turnitin. Student work will be
 used solely for plagiarism detection. The student may inform the
 instructor in writing that they refuse to participate in the plagiarism
 detection process, in which case the instructor may use other electronic
@@ -322,32 +305,32 @@ Reports will not be available for your viewing.
 
 **Intellectual Property**: All course materials, including but not
 limited to the syllabus, readings, quiz questions, exam questions, and
-assignments prepared by the instructor, are the property of the
+assignments prepared by the instructor, are the property of the
 instructor and the University. Students are prohibited from posting
-course materials online (e.g., Course Hero) and from selling course
+course materials online (e.g., Course Hero) and from selling course
 materials to or being paid for providing materials to any person or
 commercial firm without the express written permission of the professor
-teaching this course. Doing so will constitute both an academic
+teaching this course. Doing so will constitute both an academic
 integrity violation and a copyright violation. Audio and video
-recordings of class lectures, as well as images of chat or messages
-shared during course sessions, are prohibited unless I give you explicit
-permission in advance. Students with an official letter from the
+recordings of class lectures, as well as images of chat or messages
+shared during course sessions, are prohibited unless I give you explicit
+permission in advance. Students with an official letter from the
 Services for Students with Disabilities office may record the class if
 SSD has approved that service. Otherwise, recordings of lectures are
-included in the intellectual property notice described above. These
-provisions apply regardless of the course's modality. That is, they
-apply to in-person, hybrid, and online courses. 
+included in the intellectual property notice described above. These
+provisions apply regardless of the course's modality. That is, they
+apply to in-person, hybrid, and online courses.
 
-**Student Ratings of Instruction:** <span class="mark">In the final
+**Student Ratings of Instruction:** In the final
 weeks of the semester, you will be asked to complete a short survey to
 provide feedback about this class. The primary goal of student ratings
 is to help your instructor improve the class. The department chair and
 the college dean will also review feedback. You will be given 15 minutes
 of class time to complete student ratings. Please offer input honestly
 and thoughtfully. Your participation is appreciated. You can access your
-student rating surveys and get more information at [<u>Fresno State
+student rating surveys and get more information at [Fresno State
 Student Ratings for Instruction
-(SRI)</u>](https://sites.google.com/mail.fresnostate.edu/fresno-state-sri/home)</span>
+(SRI)](https://sites.google.com/mail.fresnostate.edu/fresno-state-sri/home)
 
 **Dispute Resolution**: If you have any questions or concerns about this
 course that you are unable to resolve with the instructor and/or course
@@ -389,11 +372,13 @@ reasonable accommodation for learning and evaluation. For more
 information, contact Services to Students with Disabilities in the
 University Library, Room 1202 (278-2811).
 
-### Financial Aid Satisfactory Academic Progress Standards and Appeals Process:
+## Financial Aid Satisfactory Academic Progress Standards and Appeals Process
 
 <https://studentaffairs.fresnostate.edu/financialaid/policies/sap/index.html>
 
-### The following University policies can be found on the web at:
+## University Policies on the Web
+
+The following University policies can be found on the web:
 
 - [Adding and Dropping
   Classes](http://www.fresnostate.edu/academics/facultyaffairs/documents/apm/231.pdf)
@@ -417,116 +402,118 @@ Fresno State is committed to fostering a safe, productive learning
 environment for all students. Title IX and CSU policy prohibit
 discrimination based on sex, which includes sexual harassment, domestic
 and dating violence, sexual assault, sexual exploitation, and stalking.
-We understand that sexual violence can impact a student’s *ability to be
-successful* in the learning environment. We encourage students who have
-experienced sexual misconduct *to seek information on where to report to
+We understand that sexual violence can impact a student’s ability to be
+successful in the learning environment. We encourage students who have
+experienced sexual misconduct to seek information on where to report to
 any member of our faculty or staff to ensure that the university can
-provide students with the necessary resources and supportive measures.*
+provide students with the necessary resources and supportive measures.
 
 **Students can report incidents of alleged sexual misconduct to either
 or both of the following resources:**
 
 Office of Compliance and Civil Rights \|
-[<u>occr.fresnostate.edu</u>](http://occr.fresnostate.edu/) \|
+[occr.fresnostate.edu](http://occr.fresnostate.edu/) \|
 559.278.5003
 
 Fresno State Police Department \|
-[<u>fresnostate.edu/police</u>](http://fresnostate.edu/police) \|
+[fresnostate.edu/police](http://fresnostate.edu/police) \|
 559.278.8400
 
 **Students can also report other incidents of discrimination or
 harassment to:**
 
 Office of Compliance and Civil Rights \|
-<u>[o](http://fresnostate.edu/titleix)[ccr.fresnostate.edu](http://occr.fresnostate.edu/)</u>
+[occr.fresnostate.edu](http://occr.fresnostate.edu/)
 \| 559.278.5003
 
 **Students can access *confidential support* from two separate resources
-on campus:  **
+on campus:**
 
 Counseling Services \|
-[<u>studentaffairs.fresnostate.edu/health/counseling</u>](http://studentaffairs.fresnostate.edu/health/counseling)
-\| 559.278.2734 Survivor Advocacy Services \|
-[<u>fresnostate.edu/survivoradvocate</u>](http://fresnostate.edu/survivoradvocate)
+[studentaffairs.fresnostate.edu/health/counseling](http://studentaffairs.fresnostate.edu/health/counseling)
+\| 559.278.2734
+
+Survivor Advocacy Services \|
+[fresnostate.edu/survivoradvocate](http://fresnostate.edu/survivoradvocate)
 \| 559.278.6796
 
 **Pregnancy or Related Conditions:**
 
-[<u>Pregnant
-Students</u>](https://occr.fresnostate.edu/pregnancy.html) *or those
+[Pregnant
+Students](https://occr.fresnostate.edu/pregnancy.html) or those
 with related conditions should contact the Title IX Coordinator in the
-Office of Compliance and Civil Rights for assistance.  The Title IX
+Office of Compliance and Civil Rights for assistance.  The Title IX
 Coordinator can coordinate specific actions to prevent sex
 discrimination and ensure the student's equal access to educational
-programs or activities.*
+programs or activities.
 
-*Office of Compliance and Civil Rights*
-\| <u>[o](http://fresnostate.edu/titleix)[ccr.fresnostate.edu](http://occr.fresnostate.edu/)</u> \|
+Office of Compliance and Civil Rights
+\| [occr.fresnostate.edu](http://occr.fresnostate.edu/) \|
 559.278.5003
 
-[<u>Parent
-scholars</u>](https://studentaffairs.fresnostate.edu/health/wellness/studentparents.html) *provides
+[Parent
+scholars](https://studentaffairs.fresnostate.edu/health/wellness/studentparents.html) provides
 information on priority registration and other support for parenting
-students.*
+students.
 
-[<u>Services for Students with
-Disabilities</u>](https://studentaffairs.fresnostate.edu/ssd/) *can also
+[Services for Students with
+Disabilities](https://studentaffairs.fresnostate.edu/ssd/) can also
 assist
-with* [<u>accommodations</u>](https://cm.maxient.com/reportingform.php?FresnoState&layout_id=22).
+with [accommodations](https://cm.maxient.com/reportingform.php?FresnoState&layout_id=22).
 
 **If you have concerns and you are unsure who to contact, please visit
-the [<u>Concern & Action
-Guide</u>](https://occr.fresnostate.edu/concern-action.html).**
+the [Concern & Action
+Guide](https://occr.fresnostate.edu/concern-action.html).**
 
 **Emergency Information:** In the event of an emergency, everyone in the
 campus community becomes a partner in the response. To ensure you are
 prepared and remain calm, you must make yourself familiar with campus
-protocols. To contact the Fresno State Police Department, call
+protocols. To contact the Fresno State Police Department, call
 559.278.8400 from your cell phone or 911 from a campus phone. Before an
-emergency, assess your environment for options based on the type of
+emergency, assess your environment for options based on the type of
 emergency. Identify all possible exit routes. In an emergency, always
 use the closest, safest exit. Once you exit the building, go to the
 predetermined evacuation assembly point. If that is unavailable, then go
 to an open safe space away from the emergency. Identify where and how
-you can secure yourself inside if you need to shelter in place or hide
+you can secure yourself inside if you need to shelter in place or hide
 from a threat. Be prepared to guide those around you and
-assist individuals who may need help. Additional information can be
+assist individuals who may need help. Additional information can be
 found
-at [<u>www.fresnostate.edu/emergency</u>](http://www.fresnostate.edu/emergency)
+at [www.fresnostate.edu/emergency](http://www.fresnostate.edu/emergency)
 
 ## University Services
 
 The following University services can be found on the web at:
 
-- [<u>Associated Students, Inc.</u>](https://asi.fresnostate.edu/)
+- [Associated Students, Inc.](https://asi.fresnostate.edu/)
 
-- [<u>Students with
-  Disabilities</u>](http://fresnostate.edu/studentaffairs/ssd/)
+- [Students with
+  Disabilities](http://fresnostate.edu/studentaffairs/ssd/)
 
-- [<u>Dream Success
-  Center</u>](http://fresnostate.edu/studentaffairs/dsc/index.html)
+- [Dream Success
+  Center](http://fresnostate.edu/studentaffairs/dsc/index.html)
 
-- [<u>Library</u>](https://library.fresnostate.edu/)
+- [Library](https://library.fresnostate.edu/)
 
-- [<u>Learning Center
-  Information</u>](http://fresnostate.edu/studentaffairs/lrc)
+- [Learning Center
+  Information](http://fresnostate.edu/studentaffairs/lrc)
 
-- [<u>Student Health and Counseling
-  Center</u>](https://www.fresnostate.edu/studentaffairs/health/)
+- [Student Health and Counseling
+  Center](https://www.fresnostate.edu/studentaffairs/health/)
 
-- [<u>Academic Success
-  Coaching</u>](https://studentaffairs.fresnostate.edu/lrc/supportnet/index.html)
+- [Academic Success
+  Coaching](https://studentaffairs.fresnostate.edu/lrc/supportnet/index.html)
 
-- [<u>Survivor</u>
-  <u>Advocacy</u>](https://studentaffairs.fresnostate.edu/survivoradvocate/)
+- [Survivor
+  Advocacy](https://studentaffairs.fresnostate.edu/survivoradvocate/)
 
-- [<u>Writing
-  Center</u>](http://www.fresnostate.edu/artshum/writingcenter/)
+- [Writing
+  Center](http://www.fresnostate.edu/artshum/writingcenter/)
 
-- [<u>Project
-  Rebound</u>](https://studentaffairs.fresnostate.edu/projectrebound/index.html)
+- [Project
+  Rebound](https://studentaffairs.fresnostate.edu/projectrebound/index.html)
 
-# Course Calendar 
+# Course Calendar
 
 The course schedule is subject to change due to extenuating
 circumstances. Mon/Tue and Wed/Thu sections are synchronized. For
@@ -569,10 +556,9 @@ will not meet even though Tuesday is not a holiday.
 |  | We/Th | Practical | Data analysis skills test. Clean-up. |
 | 12/07 | Mo/Tu | Check-out | Locker check-out |
 
-Schedule of experimentsTabulated schedule of experiments during 2026
-Spring semester
+Table: Schedule of experiments. {#tbl:schedule}
 
-# 
+\newpage
 
 # Appendix A: Keeping records in the laboratory (lab notebook)
 
@@ -620,7 +606,7 @@ final product:
 
 > *“The crude product (sticky brown solid, 1.23 g) was recrystallized
 > from hot ethanol (15 mL) in a 50-mL Erlenmeyer flask. After cooling to
-> rt and then to 0°C (in ice bath), the solid was collected by vacuum
+> rt and then to 0 °C (in ice bath), the solid was collected by vacuum
 > filtration, washed with ice-cold water, and dried in air for 1 h to
 > give the product as a white crystalline solid (0.38 g).”*
 
@@ -635,16 +621,16 @@ solvent) to improve the mass recovery of the product.
 
 ## Lab readiness (pre-lab)
 
-- **Satisfactory (20)**: Prelab documentation (stoichiometry table,
+- **Satisfactory (20)**: Pre-lab documentation (stoichiometry table,
   calculations, etc.) is complete, accurate, and free of consequential
   errors. The work demonstrates the student’s readiness to experiment.
 
-- **Progressing (10)**: Prelab documentation (stoichiometry table,
+- **Progressing (10)**: Pre-lab documentation (stoichiometry table,
   calculations, etc.) is complete but contains consequential errors or
   inaccuracies that compromise the student’s readiness to conduct the
   experiment.
 
-- **Incomplete (0):** Prelab documentation was not submitted, OR the
+- **Incomplete (0):** Pre-lab documentation was not submitted, OR the
   submitted material is incomplete, contains critical errors, or
   significant inaccuracies that severely compromise the student’s
   readiness for the experiment.
@@ -736,111 +722,16 @@ undergraduate STEM classrooms. Assessing process skill development and
 providing feedback to students and instructors is a key component for
 enhancing these skills in STEM programs.
 
-<table style="width:99%;">
-<colgroup>
-<col style="width: 17%" />
-<col style="width: 2%" />
-<col style="width: 24%" />
-<col style="width: 2%" />
-<col style="width: 24%" />
-<col style="width: 2%" />
-<col style="width: 24%" />
-</colgroup>
-<thead>
-<tr>
-<th style="text-align: center;"><p><strong> Category</strong></p></th>
-<th style="text-align: center;"><p><strong>0</strong></p></th>
-<th style="text-align: center;"><p><strong>1</strong></p></th>
-<th style="text-align: center;"><p><strong>2</strong></p></th>
-<th style="text-align: center;"><p><strong>3</strong></p></th>
-<th style="text-align: center;"><p><strong>4</strong></p></th>
-<th style="text-align: center;"><p><strong>5</strong></p></th>
-</tr>
-</thead>
-<tbody>
-<tr>
-<td style="text-align: center;"><p><strong>(A)</strong></p>
-<p><strong>Intent</strong></p></td>
-<td style="text-align: center;"><p><strong> </strong></p></td>
-<td style="text-align: center;"><p>Minimally conveys the purpose, and
-the content is somewhat aligned towards this intent</p></td>
-<td style="text-align: center;"></td>
-<td style="text-align: center;"><p>Partially conveys the purpose, and
-the content is mostly aligned towards this intent</p></td>
-<td style="text-align: center;"></td>
-<td style="text-align: center;"><p>Clearly conveys the purpose, and the
-content is well-aligned towards this intent</p></td>
-</tr>
-<tr>
-<td style="text-align: center;"><p><strong>(B)<br />
-Audience</strong></p></td>
-<td style="text-align: center;"></td>
-<td style="text-align: center;"><p>Rarely uses language and delivery
-style that is consistent with the norms of the subject area and suitable
-for the audience</p></td>
-<td style="text-align: center;"></td>
-<td style="text-align: center;"><p>Sometimes uses language and delivery
-style that is consistent with the norms of the subject area and suitable
-for the audience</p></td>
-<td style="text-align: center;"></td>
-<td style="text-align: center;"><p>Consistently uses language and
-delivery style that is consistent with the norms of the subject area and
-suitable for the audience</p></td>
-</tr>
-<tr>
-<td style="text-align: center;"><p><strong>(C)<br />
-Organization</strong></p></td>
-<td style="text-align: center;"></td>
-<td style="text-align: center;"><p>Rarely presents ideas in a logical
-and cohesive manner</p></td>
-<td style="text-align: center;"></td>
-<td style="text-align: center;"><p>Sometimes presents ideas in a logical
-and cohesive manner</p></td>
-<td style="text-align: center;"></td>
-<td style="text-align: center;"><p>Consistently presents ideas in a
-logical and cohesive manner</p></td>
-</tr>
-<tr>
-<td style="text-align: center;"><p><strong>(D)<br />
-Visual<br />
-Representations</strong></p></td>
-<td style="text-align: center;"></td>
-<td style="text-align: center;"><p>Rarely constructs and uses visual
-representations effectively and appropriately</p></td>
-<td style="text-align: center;"></td>
-<td style="text-align: center;"><p>Sometimes constructs and uses visual
-representations effectively and appropriately</p></td>
-<td style="text-align: center;"></td>
-<td style="text-align: center;"><p>Consistently constructs and uses
-visual representations effectively and appropriately</p></td>
-</tr>
-<tr>
-<td style="text-align: center;"><p><strong>(E)<br />
-Format<br />
-and Style</strong></p></td>
-<td style="text-align: center;"></td>
-<td style="text-align: center;"><p>Rarely selects a format and style
-that enhances the effectiveness of the communication</p></td>
-<td style="text-align: center;"></td>
-<td style="text-align: center;"><p>Sometimes selects a format and style
-that enhances the effectiveness of the communication</p></td>
-<td style="text-align: center;"></td>
-<td style="text-align: center;"><p>Consistently selects a format and
-style that enhances the effectiveness of the communication</p></td>
-</tr>
-<tr>
-<td style="text-align: center;"><p><strong>(F)<br />
-Mechanics<br />
-(written words)</strong></p></td>
-<td style="text-align: center;"></td>
-<td style="text-align: center;"><p>Rarely uses expected writing
-conventions for the form of communication</p></td>
-<td style="text-align: center;"></td>
-<td style="text-align: center;"><p>Sometimes uses expected writing
-conventions for the form of communication</p></td>
-<td style="text-align: center;"></td>
-<td style="text-align: center;"><p>Consistently uses expected writing
-conventions for the form of communication</p></td>
-</tr>
-</tbody>
-</table>
+In @tbl:elipss, scores of 2 and 4 fall between the adjacent descriptions; a score of 0
+falls below the description for 1.
+
+| **Category** | **1** | **3** | **5** |
+|--------------|-------|-------|-------|
+| **(A) Intent** | Minimally conveys the purpose, and the content is somewhat aligned towards this intent | Partially conveys the purpose, and the content is mostly aligned towards this intent | Clearly conveys the purpose, and the content is well-aligned towards this intent |
+| **(B) Audience** | Rarely uses language and delivery style that is consistent with the norms of the subject area and suitable for the audience | Sometimes uses language and delivery style that is consistent with the norms of the subject area and suitable for the audience | Consistently uses language and delivery style that is consistent with the norms of the subject area and suitable for the audience |
+| **(C) Organization** | Rarely presents ideas in a logical and cohesive manner | Sometimes presents ideas in a logical and cohesive manner | Consistently presents ideas in a logical and cohesive manner |
+| **(D) Visual Representations** | Rarely constructs and uses visual representations effectively and appropriately | Sometimes constructs and uses visual representations effectively and appropriately | Consistently constructs and uses visual representations effectively and appropriately |
+| **(E) Format and Style** | Rarely selects a format and style that enhances the effectiveness of the communication | Sometimes selects a format and style that enhances the effectiveness of the communication | Consistently selects a format and style that enhances the effectiveness of the communication |
+| **(F) Mechanics (written words)** | Rarely uses expected writing conventions for the form of communication | Sometimes uses expected writing conventions for the form of communication | Consistently uses expected writing conventions for the form of communication |
+
+Table: ELIPSS rubric for written communication. {#tbl:elipss}
