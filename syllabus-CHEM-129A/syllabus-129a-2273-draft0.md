@@ -520,41 +520,155 @@ circumstances. Mon/Tue and Wed/Thu sections are synchronized. For
 example, if a holiday falls on Monday (Labor Day), the Tuesday section
 will not meet even though Tuesday is not a holiday.
 
+\clearpage
+
 ## Schedule of Experiments
 
-| **Week of** | **Day** | **Module** | **Lab Activities** |
-|----|----|----|----|
-| 8/24 | Mo/Tu | Check-in | Lockers, orientation, safety training |
-|  | We/Th | Pre-lab | How to prepare for the experiment: pre-lab documentation |
-| 8/31 | Mo/Tu | Solubility | Exploring solubility of organic compounds |
-|  | We/Th | Extraction | Liquid–liquid extraction scheme |
-| 9/07 | Mo/Tu | Labor Day | NO LAB |
-|  | We/Th | Extraction | Finish extraction + post-lab write-up |
-| 9/14 | Mo/Tu | Chromatography | Chromatography lecture + TLC + column prep |
-|  | We/Th | Chromatography | Column chromatography |
-| 9/21 | Mo/Tu | Chromatography | Quiz 1. Gas chromatography |
-|  | We/Th | Crystallization | Sulfanilamide crystallization practice |
-| 9/28 | Mo/Tu | Crystallization | Reaction and isolation of crude acetaminophen |
-|  | We/Th | Crystallization | Purification of acetaminophen |
-| 10/05 | Mo/Tu | Distillation | Distillation theory, glass practice, acetaminophen mp |
-|  | We/Th | Distillation | Distillation experimental |
-| 10/12 | Mo/Tu | Banana | Reaction and isolation of crude product |
-|  | We/Th | Banana | Purification and analysis |
-| 10/19 | Mo/Tu | Clove | Quiz 2. Clove oil steam distillation |
-|  | We/Th | Clove | Clove oil isolation by extraction |
-| 10/26 | Mo/Tu | Clove | Analysis of clove oil by TLC and IR |
-|  | We/Th | SN1 | Unimolecular Nucleophilic Substitution (SN1) |
-| 11/02 | Mo/Tu | SN2 | Bimolecular Nucleophilic Substitution (SN2) |
-|  | We/Th | Pinacolone | Pinacol rearrangement - worksheet + prep |
-| 11/09 | Mo/Tu | Pinacolone | Pinacol rearrangement - reaction |
-|  | We/Th | Veterans Day | NO LAB |
-| 11/16 | Mo/Tu | Pinacolone | Quiz 3. Pinacol rearrangement - analysis of 2,4-DNP derivative |
-|  | We/Th | Make-ups | Make-ups |
-| 11/23 | Mo/Tu | Thanksgiving | NO LAB |
-|  | We/Th | Thanksgiving | NO LAB |
-| 11/30 | Mo/Tu | Practical | Technical skills test: synthesis of a solid compound |
-|  | We/Th | Practical | Data analysis skills test. Clean-up. |
-| 12/07 | Mo/Tu | Check-out | Locker check-out |
+### Section 1: Monday & Wednesday (MW)
+
+|   # | Day |  Date  | Description                       |
+| --: | :-: | :----: | :-------------------------------- |
+|   — | Wed | Jan 20 | Locker check-in                   |
+|   1 | Mon | Jan 25 | Lab readiness                     |
+|   2 | Wed | Jan 27 | Extraction, recrystallization, mp |
+|   3 | Mon | Feb 01 | Extraction, recrystallization, mp |
+|   4 | Wed | Feb 03 | Extraction, recrystallization, mp |
+|   5 | Mon | Feb 08 | Chromatography                    |
+|   6 | Wed | Feb 10 | Chromatography                    |
+|   — | Mon | Feb 15 | Holiday – President's Day         |
+|   7 | Wed | Feb 17 | Quiz 1. Chromatography            |
+|   8 | Mon | Feb 22 | Chromatography                    |
+|   9 | Wed | Feb 24 | Acetaminophen synthesis           |
+|  10 | Mon | Mar 01 | Acetaminophen synthesis           |
+|  11 | Wed | Mar 03 | Acetaminophen synthesis           |
+|  12 | Mon | Mar 08 | Distillation & GC                 |
+|  13 | Wed | Mar 10 | Distillation & GC                 |
+|  14 | Mon | Mar 15 | Distillation & GC                 |
+|  15 | Wed | Mar 17 | Quiz 2. Distillation & GC         |
+|   — | Mon | Mar 22 | Spring Break                      |
+|   — | Wed | Mar 24 | Spring Break                      |
+|   — | Mon | Mar 29 | Make-up day                       |
+|   — | Wed | Mar 31 | Holiday – Farmworkers Day         |
+|  16 | Mon | Apr 05 | Banana oil                        |
+|  17 | Wed | Apr 07 | Banana oil                        |
+|  18 | Mon | Apr 12 | Banana oil                        |
+|  19 | Wed | Apr 14 | Nucleophilic substitution         |
+|  20 | Mon | Apr 19 | Nucleophilic substitution         |
+|  21 | Wed | Apr 21 | Pinacol rearrangement             |
+|  22 | Mon | Apr 26 | Pinacol rearrangement             |
+|  23 | Wed | Apr 28 | Practical 1                       |
+|  24 | Mon | May 03 | Practical 2                       |
+|  25 | Wed | May 05 | Buffer                            |
+|   — | Mon | May 10 | Locker check-out                  |
+
+
+\newpage
+| #   | Day | Date   | Topic                                         |
+| --- | --- | ------ | --------------------------------------------- |
+| --  | We  | Jan 20 | Lockers, orientation, safety training         |
+| 1   | Mo  | Jan 25 | Lab readiness (pre-lab & RAMP)                |
+| 2   | We  | Jan 27 | Extraction                                    |
+| 3   | Mo  | Feb 01 | Recrystallization                             |
+| 4   | We  | Feb 03 | Melting point analysis, post-lab write up     |
+| 5   | Mo  | Feb 08 | TLC of the extract, column method development |
+| 6   | We  | Feb 10 | Column chromatography                         |
+|     | Mo  | Feb 15 | _Holiday -- President's Day_                  |
+| 7   | We  | Feb 17 | Quiz 1, Post-lab write up                     |
+| 8   | Mo  | Feb 22 |                                               |
+| 9   | We  | Feb 24 |                                               |
+| 10  | Mo  | Mar 01 |                                               |
+| 11  | We  | Mar 03 |                                               |
+| 12  | Mo  | Mar 08 |                                               |
+| 13  | We  | Mar 10 |                                               |
+| 14  | Mo  | Mar 15 |                                               |
+| 15  | We  | Mar 17 |                                               |
+|     | Mo  | Mar 22 | _Spring Break_                                |
+|     | We  | Mar 24 | _Spring Break_                                |
+|     | Mo  | Mar 29 | _Make-up day_                                 |
+|     | We  | Mar 31 | _Holiday -- Farmworkers Day_                  |
+| 16  | Mo  | Apr 05 |                                               |
+| 17  | We  | Apr 07 |                                               |
+| 18  | Mo  | Apr 12 |                                               |
+| 19  | We  | Apr 14 |                                               |
+| 20  | Mo  | Apr 19 |                                               |
+| 21  | We  | Apr 21 |                                               |
+| 22  | Mo  | Apr 26 |                                               |
+| 23  | We  | Apr 28 |                                               |
+| 24  | Mo  | May 03 |                                               |
+| 25  | We  | May 05 |                                               |
+| --  | Mo  | May 10 | Locker check-out                              |
+
+### Section 2: Tuesday & Thursday (TuTh)
+
+| #   | Day | Date   | Topic                                 |
+| --- | --- | ------ | ------------------------------------- |
+| --  | Th  | Jan 21 | Lockers, orientation, safety training |
+| 1   | Tu  | Jan 26 |                                       |
+| 2   | Th  | Jan 28 |                                       |
+| 3   | Tu  | Feb 02 |                                       |
+| 4   | Th  | Feb 04 |                                       |
+| 5   | Tu  | Feb 09 |                                       |
+| 6   | Th  | Feb 11 |                                       |
+| 7   | Tu  | Feb 16 | Quiz 1                                |
+|     | Th  | Feb 18 | _Make-up day_                         |
+| 8   | Tu  | Feb 23 |                                       |
+| 9   | Th  | Feb 25 |                                       |
+| 10  | Tu  | Mar 02 |                                       |
+| 11  | Th  | Mar 04 |                                       |
+| 12  | Tu  | Mar 09 |                                       |
+| 13  | Th  | Mar 11 |                                       |
+| 14  | Tu  | Mar 16 |                                       |
+| 15  | Th  | Mar 18 |                                       |
+| --  | Tu  | Mar 23 | _Spring Break_                        |
+| --  | Th  | Mar 25 | _Spring Break_                        |
+| --  | Tu  | Mar 30 | _Make-up day_                         |
+| --  | Th  | Apr 01 | _No class (Farmworkers Day)_          |
+| 16  | Tu  | Apr 06 |                                       |
+| 17  | Th  | Apr 08 |                                       |
+| 18  | Tu  | Apr 13 |                                       |
+| 19  | Th  | Apr 15 |                                       |
+| 20  | Tu  | Apr 20 |                                       |
+| 21  | Th  | Apr 22 |                                       |
+| 22  | Tu  | Apr 27 |                                       |
+| 23  | Th  | Apr 29 |                                       |
+| 24  | Tu  | May 04 |                                       |
+| 25  | Th  | May 06 |                                       |
+| --  | Tu  | May 11 | Locker check-out                      |
+
+
+| **Week of** | **Day** | **Module**      | **Lab Activities**                                             |
+| ----------- | ------- | --------------- | -------------------------------------------------------------- |
+| 8/24        | Mo/Tu   | Check-in        | Lockers, orientation, safety training                          |
+|             | We/Th   | Pre-lab         | How to prepare for the experiment: pre-lab documentation       |
+| 8/31        | Mo/Tu   | Solubility      | Exploring solubility of organic compounds                      |
+|             | We/Th   | Extraction      | Liquid–liquid extraction scheme                                |
+| 9/07        | Mo/Tu   | Labor Day       | NO LAB                                                         |
+|             | We/Th   | Extraction      | Finish extraction + post-lab write-up                          |
+| 9/14        | Mo/Tu   | Chromatography  | Chromatography lecture + TLC + column prep                     |
+|             | We/Th   | Chromatography  | Column chromatography                                          |
+| 9/21        | Mo/Tu   | Chromatography  | Quiz 1. Gas chromatography                                     |
+|             | We/Th   | Crystallization | Sulfanilamide crystallization practice                         |
+| 9/28        | Mo/Tu   | Crystallization | Reaction and isolation of crude acetaminophen                  |
+|             | We/Th   | Crystallization | Purification of acetaminophen                                  |
+| 10/05       | Mo/Tu   | Distillation    | Distillation theory, glass practice, acetaminophen mp          |
+|             | We/Th   | Distillation    | Distillation experimental                                      |
+| 10/12       | Mo/Tu   | Banana          | Reaction and isolation of crude product                        |
+|             | We/Th   | Banana          | Purification and analysis                                      |
+| 10/19       | Mo/Tu   | Clove           | Quiz 2. Clove oil steam distillation                           |
+|             | We/Th   | Clove           | Clove oil isolation by extraction                              |
+| 10/26       | Mo/Tu   | Clove           | Analysis of clove oil by TLC and IR                            |
+|             | We/Th   | SN1             | Unimolecular Nucleophilic Substitution (SN1)                   |
+| 11/02       | Mo/Tu   | SN2             | Bimolecular Nucleophilic Substitution (SN2)                    |
+|             | We/Th   | Pinacolone      | Pinacol rearrangement - worksheet + prep                       |
+| 11/09       | Mo/Tu   | Pinacolone      | Pinacol rearrangement - reaction                               |
+|             | We/Th   | Veterans Day    | NO LAB                                                         |
+| 11/16       | Mo/Tu   | Pinacolone      | Quiz 3. Pinacol rearrangement - analysis of 2,4-DNP derivative |
+|             | We/Th   | Make-ups        | Make-ups                                                       |
+| 11/23       | Mo/Tu   | Thanksgiving    | NO LAB                                                         |
+|             | We/Th   | Thanksgiving    | NO LAB                                                         |
+| 11/30       | Mo/Tu   | Practical       | Technical skills test: synthesis of a solid compound           |
+|             | We/Th   | Practical       | Data analysis skills test. Clean-up.                           |
+| 12/07       | Mo/Tu   | Check-out       | Locker check-out                                               |
 
 Table: Schedule of experiments. {#tbl:schedule}
 
